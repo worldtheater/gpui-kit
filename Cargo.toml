@@ -42,6 +42,7 @@ members = [
     "crates/shell",
     "crates/shell/rquickjs-compat",
 ]
+exclude = ["crates/gpui-pre-apple"]
 resolver = "2"
 
 [workspace.package]

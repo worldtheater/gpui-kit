@@ -99,6 +99,7 @@ impl RenderOnce for SearchableListItemElement {
             .id(self.id)
             .relative()
             .gap_x_1()
+            .my(cx.theme().spacing_tokens().xxs / 2.)
             .py_1()
             .px_2()
             .rounded(cx.theme().radius)

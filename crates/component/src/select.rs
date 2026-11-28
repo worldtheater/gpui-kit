@@ -542,7 +542,10 @@ where
         let show_clean = self.state.cleanable && self.selected_index(cx).is_some();
         let bounds = self.state.bounds;
         let allow_open = !(self.state.open || self.state.disabled);
-        let outline_visible = self.state.open || (is_focused && !self.state.disabled);
+        let outline_visible = is_focused
+            && window.last_input_was_keyboard()
+            && !self.state.disabled
+            && !self.state.open;
 
         let (bg, fg) = input_style(self.state.disabled, cx);
 
